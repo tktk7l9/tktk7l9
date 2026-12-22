@@ -23,7 +23,7 @@ Web だけでなく、macOS ネイティブ（Swift / SwiftUI）、Electron、Cl
 
 ## リンク
 
-- **[ポートフォリオ](https://my-apps-portal.saitotakuya0719.workers.dev)** — 個人開発 20 作品・テスト総数 19,000 件超。Lighthouse・テストカバレッジ・脆弱性などの計測値つき
+- **[ポートフォリオ](https://my-apps-portal.saitotakuya0719.workers.dev)** — 個人開発 20 作品・テスト総数 20,000 件超。Lighthouse・テストカバレッジ・脆弱性などの計測値つき
 - **[職務経歴書](https://resume.saitotakuya0719.workers.dev)** — 経歴・スキル詳細（日本語 / English）。お問い合わせもこちらから
 
 ## 主な技術
